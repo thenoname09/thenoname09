@@ -4,19 +4,17 @@
   </a>
 </p>
 
-
-
-
 ### About Me
 
-- 💻 I'm currently working with **Next.js, React.js, Tailwind CSS, and Framer Motion** for frontend development
-- 🛠️ Using **Node.js, Express.js, MongoDB, and REST APIs** for the backend
-- 🔐 Focused on **secure authentication** — Better Auth, JSON Web Tokens, and Google OAuth — plus **Stripe** payment integrations
-- ⚡ Currently exploring **Vite** and AI-assisted coding tools like **Cursor** to speed up my development workflow
-- 🌱 Continuously sharpening my full-stack skills and exploring new tools
+I am a dedicated **MERN Stack Developer** focused on building secure, scalable, and highly responsive full-stack applications.
+
+- 💻 Crafting user interfaces with **Next.js, React.js, Tailwind CSS, and Framer Motion**
+- 🛠️ Architecting backends using the **MERN Stack (Node.js, Express.js, MongoDB)** and REST APIs
+- 🔐 Implementing secure flows with **Better Auth, JSON Web Tokens, Google OAuth**, and **Stripe** integrations
+- ⚡ Accelerating my workflow by leveraging **Vite** and AI-assisted tools like **Cursor**
+- 🌱 Continuously sharpening my full-stack architecture skills and exploring new modern tools
 - 💬 Ask me about **Full-Stack development (Next.js, React, Node.js, Express.js, MongoDB)**
 - 📫 Reach me at **rafiadnan.dev365@gmail.com** or **[LinkedIn](https://www.linkedin.com/in/rafi-adnan02/)**
-
 ---
 
 ### 🛠️ Tech Stack
