@@ -13,7 +13,6 @@ I am a dedicated **MERN Stack Developer** focused on building secure, scalable, 
 - 🔐 Implementing secure flows with **Better Auth, JSON Web Tokens, Google OAuth**, and **Stripe** integrations
 - ⚡ Accelerating my workflow by leveraging **Vite** and AI-assisted tools like **Cursor**
 - 🌱 Continuously sharpening my full-stack architecture skills and exploring new modern tools
-- 💬 Ask me about **Full-Stack development (Next.js, React, Node.js, Express.js, MongoDB)**
 - 📫 Reach me at **rafiadnan.dev365@gmail.com** 
 ---
 
